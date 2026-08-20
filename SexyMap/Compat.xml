@@ -1,0 +1,10 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+	<!-- Register an empty virtual "BackdropTemplate" so that the many
+	     CreateFrame(..., "BackdropTemplate") calls in the retail code resolve.
+	     3.3.5a frames already provide SetBackdrop natively, so the template
+	     needs no body. -->
+	<Frame name="BackdropTemplate" virtual="true"/>
+
+	<Script file="Compat.lua"/>
+</Ui>

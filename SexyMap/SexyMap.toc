@@ -1,0 +1,40 @@
+## Interface: 30300
+## Version: v12.1.0-wrath335
+## Title: SexyMap
+## Notes: Spice up your minimap with some sexy options. (WotLK 3.3.5a port)
+## Author: Funkeh (3.3.5a compat by shim)
+## X-Credits: Antiarc (Former Author)
+## SavedVariables: SexyMap2DB
+## OptionalDeps: Ace3, AceGUI-3.0-SharedMediaWidgets, LibSharedMedia-3.0, Blizzard_TimeManager
+
+# 3.3.5a compatibility shim - MUST load before everything else
+Compat.xml
+
+Init_Wrath.lua
+
+embeds.xml
+
+localization\enUS.lua
+localization\deDE.lua
+localization\ruRU.lua
+localization\esES.lua
+localization\esMX.lua
+localization\frFR.lua
+localization\itIT.lua
+localization\koKR.lua
+localization\zhTW.lua
+localization\zhCN.lua
+localization\ptBR.lua
+
+SexyMap_Wrath.lua
+
+Shapes_Classic.lua
+Buttons_Classic.lua
+BorderPresets.lua
+Borders_Classic.lua
+Clock.lua
+Coordinates.lua
+HudMap.lua
+Movers_Classic.lua
+Ping.lua
+ZoneText.lua

@@ -1,0 +1,25 @@
+<Ui xmlns="http://www.blizzard.com/wow/ui/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.blizzard.com/wow/ui/
+..\FrameXML\UI.xsd">
+
+<Script file="Libs\LibStub.lua"/>
+<!--
+  WotLK 3.3.5a port: the following shared libraries are NOT loaded from SexyMap.
+  SexyMap ships retail versions that are newer than the client's, and LibStub
+  always uses the highest version - so SexyMap's copies would hijack these
+  libraries for every addon and mis-render some minimap icons (WeakAuras/Grid/
+  Skada) on 3.3.5a. Other addons on this client (Bartender4, DBM, Grid, ...)
+  load first and provide 3.3.5a-native versions, which SexyMap uses via LibStub.
+    <Script file="Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua"/>
+    <Script file="Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua"/>
+    <Include file="Libs\LibSharedMedia-3.0\lib.xml"/>
+    <Include file="Libs\LibDBIcon-1.0\lib.xml"/>
+-->
+<!--@no-lib-strip@-->
+<Include file="Libs\AceGUI-3.0\AceGUI-3.0.xml"/>
+<Include file="Libs\AceConfigRegistry-3.0\AceConfigRegistry-3.0.xml"/>
+<Include file="Libs\AceConfigDialog-3.0\AceConfigDialog-3.0.xml"/>
+<Include file="Libs\AceGUI-3.0-SharedMediaWidgets\widget.xml"/>
+<Include file="Libs\LibDDI-1.0\lib.xml"/>
+<!--@end-no-lib-strip@-->
+
+</Ui>
